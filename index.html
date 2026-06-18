@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <div class="header">
+      <h1>Application Tracker</h1>
+      <button class="add-btn" onclick="openModal()">+ Add Application</button>
+    </div>
+
+    <div class="stats" id="stats"></div>
+    <div class="board" id="board"></div>
+
+    <div class="modal-bg" id="modal-bg">
+      <div class="modal">
+        <h3 id="modal-title">New Application</h3>
+        <div class="field"><label>Company</label><input type="text" id="f-company" placeholder="e.g. Spotify"></div>
+        <div class="field"><label>Role</label><input type="text" id="f-role" placeholder="e.g. Product Designer"></div>
+        <div class="field">
+          <label>Work Type</label>
+          <select id="f-type">
+            <option>Remote</option>
+            <option>Hybrid</option>
+            <option>On-site</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Status</label>
+          <select id="f-status">
+            <option>Applied</option>
+            <option>Interview</option>
+            <option>Offer</option>
+            <option>Rejected</option>
+          </select>
+        </div>
+        <div class="modal-actions">
+          <button class="btn-cancel" onclick="closeModal()">Cancel</button>
+          <button class="btn-primary" onclick="saveApp()">Save</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
